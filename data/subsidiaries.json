@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "technologies",
+    "name": "Verscom Technologies",
+    "tagline": "Transforming Businesses Through Technology",
+    "category": "Technology",
+    "description": "Verscom Technologies delivers innovative technology solutions that help organizations improve efficiency, enhance productivity, and accelerate digital transformation.",
+    "focusTitle": "Services",
+    "services": [
+      "Software Development",
+      "Web & Mobile Applications",
+      "Artificial Intelligence Solutions",
+      "Cloud Infrastructure",
+      "ERP & Business Automation",
+      "Cybersecurity Solutions",
+      "IT Consulting",
+      "Managed Services"
+    ],
+    "goal": "To empower businesses with cutting-edge technology solutions that drive growth and competitiveness in the digital economy.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "slug": "media",
+    "name": "Verscom Media",
+    "tagline": "Creating Stories That Inspire",
+    "category": "Media",
+    "description": "Verscom Media specializes in branding, content creation, digital marketing, and media production services that help businesses connect with their audiences and strengthen their market presence.",
+    "focusTitle": "Services",
+    "services": [
+      "Branding & Identity Design",
+      "Digital Marketing",
+      "Media Production",
+      "Photography & Videography",
+      "Social Media Management",
+      "Advertising Campaigns",
+      "Public Relations",
+      "Creative Content Development"
+    ],
+    "goal": "To help brands communicate effectively, engage audiences, and achieve measurable business growth.",
+    "image": "https://images.unsplash.com/photo-1492612235824-c4c8cb406d03?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "slug": "hotel-suite",
+    "name": "Verscom Hotel & Suite",
+    "tagline": "Redefining Hospitality Excellence",
+    "category": "Hospitality",
+    "description": "Verscom Hotel & Suite offers premium accommodation and hospitality services designed to provide guests with comfort, convenience, and memorable experiences.",
+    "focusTitle": "Features",
+    "services": [
+      "Luxury Rooms & Suites",
+      "Executive Accommodation",
+      "Conference Facilities",
+      "Fine Dining",
+      "Event Hosting",
+      "Corporate Hospitality Services",
+      "Airport Transfers",
+      "Concierge Services"
+    ],
+    "goal": "To deliver exceptional hospitality experiences that exceed guest expectations.",
+    "image": "https://images.unsplash.com/photo-1542314831-c6a4d1409e54?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "slug": "farms",
+    "name": "Verscom Farms",
+    "tagline": "Growing Prosperity Through Agriculture",
+    "category": "Agriculture",
+    "description": "Verscom Farms is committed to sustainable agricultural practices that enhance food security, support local economies, and contribute to national development.",
+    "focusTitle": "Areas of Focus",
+    "services": [
+      "Crop Production",
+      "Livestock Farming",
+      "Poultry Farming",
+      "Aquaculture",
+      "Agro-Processing",
+      "Agricultural Technology",
+      "Food Distribution",
+      "Sustainable Farming Practices"
+    ],
+    "goal": "To become a leading agricultural enterprise that delivers quality products while promoting sustainable food production.",
+    "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=2070&auto=format&fit=crop"
+  },
+  {
+    "slug": "fun-hub",
+    "name": "Verscom Fun Hub",
+    "tagline": "Entertainment Beyond Expectations",
+    "category": "Entertainment",
+    "description": "Verscom Fun Hub is a modern entertainment and recreation destination designed for families, individuals, and organizations seeking fun, relaxation, and memorable experiences.",
+    "focusTitle": "Facilities",
+    "services": [
+      "Gaming Arcade",
+      "Virtual Reality Experiences",
+      "Family Entertainment Center",
+      "Event Spaces",
+      "Recreational Activities",
+      "Children's Play Areas",
+      "E-Sports Competitions",
+      "Social Events"
+    ],
+    "goal": "To create exciting entertainment experiences that bring people together and enrich communities.",
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=2071&auto=format&fit=crop"
+  },
+  {
+    "slug": "luxury-apartments",
+    "name": "Verscom Luxury Apartments",
+    "tagline": "Luxury Living Redefined",
+    "category": "Real Estate",
+    "description": "Verscom Luxury Apartments develops and manages premium residential and serviced apartment properties that combine elegance, comfort, and modern living.",
+    "focusTitle": "Offerings",
+    "services": [
+      "Luxury Apartments",
+      "Serviced Apartments",
+      "Short-Term Rentals",
+      "Property Management",
+      "Corporate Housing",
+      "Smart Home Solutions",
+      "Premium Residential Developments",
+      "Real Estate Investment Opportunities"
+    ],
+    "goal": "To provide exceptional living spaces that deliver comfort, prestige, and long-term value.",
+    "image": "https://images.unsplash.com/photo-1600607687959-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop"
+  }
+]

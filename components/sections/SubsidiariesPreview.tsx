@@ -1,6 +1,7 @@
 import { FadeIn } from "@/components/gsap/FadeIn";
 import Image from "next/image";
 import Link from "next/link";
+import type { Subsidiary } from "@/lib/subsidiaries-content";
 import {
   ArrowRight,
   Monitor,
@@ -11,64 +12,20 @@ import {
   Home,
 } from "lucide-react";
 
-const subsidiaries = [
-  {
-    title: "Verscom Technologies",
-    slug: "technologies",
-    tagline: "Transforming Businesses Through Technology",
-    category: "Technology",
-    icon: Monitor,
-    image:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
-  },
-  {
-    title: "Verscom Media",
-    slug: "media",
-    tagline: "Creating Stories That Inspire",
-    category: "Media",
-    icon: PlaySquare,
-    image:
-      "https://images.unsplash.com/photo-1492612235824-c4c8cb406d03?w=800&q=80",
-  },
-  {
-    title: "Verscom Hotel & Suite",
-    slug: "hotel-suite",
-    tagline: "Redefining Hospitality Excellence",
-    category: "Hospitality",
-    icon: Building,
-    image:
-      "https://images.unsplash.com/photo-1542314831-c6a4d1409e54?w=800&q=80",
-  },
-  {
-    title: "Verscom Farms",
-    slug: "farms",
-    tagline: "Growing Prosperity Through Agriculture",
-    category: "Agriculture",
-    icon: Tractor,
-    image:
-      "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&q=80",
-  },
-  {
-    title: "Verscom Fun Hub",
-    slug: "fun-hub",
-    tagline: "Entertainment Beyond Expectations",
-    category: "Entertainment",
-    icon: Gamepad2,
-    image:
-      "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80",
-  },
-  {
-    title: "Verscom Luxury Apartments",
-    slug: "luxury-apartments",
-    tagline: "Luxury Living Redefined",
-    category: "Real Estate",
-    icon: Home,
-    image:
-      "https://images.unsplash.com/photo-1600607687959-ce8a6c25118c?w=800&q=80",
-  },
-];
+const slugToIcon = {
+  technologies: Monitor,
+  media: PlaySquare,
+  "hotel-suite": Building,
+  farms: Tractor,
+  "fun-hub": Gamepad2,
+  "luxury-apartments": Home,
+};
 
-export function SubsidiariesPreview() {
+interface SubsidiariesPreviewProps {
+  subsidiaries: Subsidiary[];
+}
+
+export function SubsidiariesPreview({ subsidiaries }: SubsidiariesPreviewProps) {
   return (
     <section className="py-32 bg-[#f8fafc]">
       <div className="container mx-auto px-6 lg:px-16">
@@ -100,7 +57,7 @@ export function SubsidiariesPreview() {
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {subsidiaries.map((sub, index) => {
-            const Icon = sub.icon;
+            const Icon = slugToIcon[sub.slug as keyof typeof slugToIcon] ?? Building;
             return (
               <FadeIn key={sub.slug} direction="up" delay={0.07 * index}>
                 <Link href={`/subsidiaries/${sub.slug}`} className="group block">
@@ -108,7 +65,7 @@ export function SubsidiariesPreview() {
                     {/* Image with zoom on hover */}
                     <Image
                       src={sub.image}
-                      alt={sub.title}
+                      alt={sub.name}
                       fill
                       className="object-cover opacity-55 group-hover:opacity-40 group-hover:scale-110 transition-all duration-700"
                     />
@@ -131,7 +88,7 @@ export function SubsidiariesPreview() {
                     {/* Content */}
                     <div className="absolute bottom-0 left-0 right-0 p-6">
                       <h3 className="font-serif text-xl text-white font-bold mb-1.5 group-hover:text-[#d4af37] transition-colors duration-300">
-                        {sub.title}
+                        {sub.name}
                       </h3>
                       <p className="text-white/55 text-sm mb-4 line-clamp-1">
                         {sub.tagline}

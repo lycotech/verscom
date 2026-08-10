@@ -1,8 +1,11 @@
 import Image from "next/image";
 import { FadeIn } from "@/components/gsap/FadeIn";
 import { SubsidiariesPreview } from "@/components/sections/SubsidiariesPreview";
+import { getSubsidiaries } from "@/lib/subsidiaries-content";
 
-export default function SubsidiariesPage() {
+export default async function SubsidiariesPage() {
+  const subsidiaries = await getSubsidiaries();
+
   return (
     <>
       {/* Hero Section */}
@@ -29,7 +32,7 @@ export default function SubsidiariesPage() {
       </section>
 
       {/* Grid Section */}
-      <SubsidiariesPreview />
+      <SubsidiariesPreview subsidiaries={subsidiaries} />
     </>
   );
 }

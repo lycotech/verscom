@@ -5,14 +5,17 @@ import { SubsidiariesPreview } from "@/components/sections/SubsidiariesPreview";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 import { CSRPreview } from "@/components/sections/CSRPreview";
 import { ChairmansMessage } from "@/components/sections/ChairmansMessage";
+import { getSubsidiaries } from "@/lib/subsidiaries-content";
 
-export default function Home() {
+export default async function Home() {
+  const subsidiaries = await getSubsidiaries();
+
   return (
     <>
       <Hero />
       <GroupOverview />
       <CoreValues />
-      <SubsidiariesPreview />
+      <SubsidiariesPreview subsidiaries={subsidiaries} />
       <WhyChooseUs />
       <CSRPreview />
       <ChairmansMessage />

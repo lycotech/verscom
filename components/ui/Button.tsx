@@ -31,13 +31,25 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     const variantStyles = variants[variant];
     const sizeStyles = sizes[size];
 
-    return (
-      <button
-        className={cn(baseStyles, variantStyles, sizeStyles, className)}
-        ref={ref}
-        {...props}
-      />
-    );
+    if (asChild && React.isValidElement(props.children)) {
+      const { children, ...restProps } = props;
+
+      return React.cloneElement(
+        children as React.ReactElement<{ className?: string }>,
+        {
+          ...restProps,
+          className: cn(
+            baseStyles,
+            variantStyles,
+            sizeStyles,
+            (children.props as { className?: string }).className,
+            className,
+          ),
+        },
+      );
+    }
+
+    return <button className={cn(baseStyles, variantStyles, sizeStyles, className)} ref={ref} {...props} />;
   }
 );
 Button.displayName = "Button";

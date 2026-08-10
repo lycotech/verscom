@@ -39,7 +39,7 @@ export default function ContactPage() {
               <FadeIn direction="right">
                 <h2 className="text-[#0a192f] font-serif font-bold text-3xl mb-6">Get in Touch</h2>
                 <p className="text-gray-600 mb-10">
-                  Whether you're looking to partner with one of our subsidiaries or have a general inquiry about Verscom Group Limited, our team is ready to assist you.
+                  Whether you&apos;re looking to partner with one of our subsidiaries or have a general inquiry about Verscom Group Limited, our team is ready to assist you.
                 </p>
 
                 <div className="space-y-8">

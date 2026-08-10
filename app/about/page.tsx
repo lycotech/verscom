@@ -33,7 +33,7 @@ export default function AboutPage() {
               <div className="bg-[#f8fafc] p-10 rounded-2xl border border-gray-100 h-full">
                 <h2 className="text-[#0a192f] font-serif font-bold text-3xl mb-6">Our Vision</h2>
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  To become Africa's most trusted and innovative diversified business group, creating sustainable value across industries and positively impacting lives through excellence, technology, and entrepreneurship.
+                  To become Africa&apos;s most trusted and innovative diversified business group, creating sustainable value across industries and positively impacting lives through excellence, technology, and entrepreneurship.
                 </p>
               </div>
             </FadeIn>

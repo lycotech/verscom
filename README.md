@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Verscom Group Website
+
+This is a Next.js 16 App Router project for Verscom Group Limited.
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Configure environment variables:
+
+```bash
+cp .env.example .env
+```
+
+Update `.env` with your MySQL connection string and admin API key.
+
+3. Generate Prisma client and run migrations:
+
+```bash
+npm run db:generate
+npm run db:migrate
+npm run db:seed
+```
+
+4. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Subsidiary Dashboard
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Dashboard URL: `/dashboard/subsidiaries`
+- API endpoints:
+	- `GET /api/subsidiaries`
+	- `GET /api/subsidiaries/[slug]`
+	- `PUT /api/subsidiaries/[slug]`
+- Set `ADMIN_API_KEY` in `.env` and enter the same key in the dashboard before saving.
+- Uploaded subsidiary images are stored in `public/uploads/subsidiaries`.
 
-## Learn More
+## Notes
 
-To learn more about Next.js, take a look at the following resources:
+- Each subsidiary has its own page at `/subsidiaries/[slug]`.
+- Subsidiary content is managed in MySQL via Prisma.
+- If `DATABASE_URL` is missing, pages fall back to `data/subsidiaries.json` for read-only display.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
